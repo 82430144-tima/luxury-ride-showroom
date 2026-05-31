@@ -1,0 +1,280 @@
+.car-details-page{
+    background-color: #0a0a0a;
+    min-height: 100vh;
+    color: #fff;
+}
+
+.not-found{
+    padding: 80px 20px;
+    color: #fff;
+}
+
+.details-img{
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    max-height: 380px;
+    border: 1px solid #333;
+}
+
+.details-badge{
+    display: inline-block;
+    background-color: rgba(212, 175, 55, 0.15);
+    border: 1px solid #d4af37;
+    color: #d4af37;
+    padding: 3px 14px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.details-name{
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.details-price{
+    color: #d4af37;
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.details-desc{
+    color: #aaa;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.specs-grid{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.spec-box{
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: border-color 0.3s;
+}
+
+.spec-box:hover{
+    border-color: #d4af37;
+}
+
+.spec-icon{
+    font-size: 1.4rem;
+    margin-bottom: 4px;
+}
+
+.spec-value{
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.spec-label{
+    color: #888;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.details-engine{
+    color: #bbb;
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+}
+
+.details-engine strong{
+    color: #fff;
+}
+
+.action-buttons{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.btn-engine{
+    background-color: transparent;
+    border: 2px solid #888;
+    color: #ccc;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-engine:hover{
+    border-color: #d4af37;
+    color: #d4af37;
+}
+
+.calculator-section{
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid #222;
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.section-heading{
+    color: #d4af37;
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #222;
+}
+
+.calc-label{
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.calc-input{
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.calc-input:focus{
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.15);
+}
+
+.calc-input option{
+    background-color: #1a1a1a;
+}
+
+.calc-result{
+    background-color: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 6px;
+    padding: 14px 18px;
+    color: #fff;
+    font-size: 1rem;
+}
+
+.calc-result small{
+    color: #888;
+    display: block;
+    margin-top: 4px;
+}
+
+.reviews-section{
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid #222;
+    border-radius: 10px;
+    padding: 28px;
+}
+
+.review-input{
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.review-input::placeholder{
+    color: #555;
+}
+
+.review-input:focus{
+    outline: none;
+    border-color: #d4af37;
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.15);
+}
+
+.review-input option{
+    background-color: #1a1a1a;
+}
+
+.review-card{
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid #2a2a2a;
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    transition: border-color 0.3s;
+}
+
+.review-card:hover{
+    border-color: #444;
+}
+
+.review-header{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.review-author{
+    color: #fff;
+    font-size: 0.95rem;
+}
+
+.review-stars{
+    font-size: 0.85rem;
+}
+
+.review-date{
+    color: #666;
+    font-size: 0.8rem;
+    margin-left: auto;
+}
+
+.btn-delete-review{
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 0;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+}
+
+.btn-delete-review:hover{
+    opacity: 1;
+}
+
+.review-text{
+    color: #bbb;
+    font-size: 0.9rem;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.no-reviews{
+    color: #666;
+    font-size: 0.95rem;
+}
+
+@media(max-width: 768px){
+    .details-name{
+        font-size: 1.5rem;
+    }
+    .specs-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}

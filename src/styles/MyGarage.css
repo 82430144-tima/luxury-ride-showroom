@@ -1,0 +1,170 @@
+.garage-page{
+    background-color: #0a0a0a;
+    min-height: 100vh;
+    color: #fff;
+}
+.garage-title{
+    color: #fff;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+.garage-subtitle{
+    color: #999;
+    font-size: 1rem;
+}
+.garage-section{
+    background-color: rgba(255,255,255,0.02);
+    border: 1px solid #1e1e1e;
+    border-radius: 10px;
+    padding: 28px;
+}
+.section-heading{
+    color: #c0c0c0;
+    font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #222;;
+}
+.empty-state{
+    color: #777;
+    font-size: 0.95rem;
+    padding: 20px 0;
+}
+.garage-car-card{
+    background-color: rgba(255,255,255,0.04);
+    border: 1px solid #222;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+.garage-car-card:hover{
+    border-color: #c0c0c0;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+}
+.garage-car-img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+.garage-car-info{
+    padding: 16px;
+}
+.garage-car-name{
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.garage-car-price{
+    color: #c0c0c0;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+.garage-car-actions{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.btn-danger-sm {
+  background-color: transparent;
+  border: 1px solid #e74c3c;
+  color: #e74c3c;
+  padding: 5px 14px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-danger-sm:hover{
+    background-color: #e74c3c;
+    color: #fff;
+}
+.booking-form{
+    background-color: rgba(255,255,255,0.03);
+    border: 1px solid #222;
+    border-radius: 8px;
+    padding: 24px;
+    margin-bottom: 20px;
+}
+.booking-label{
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+    display: block;
+}
+.booking-input{
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius:4px ;
+}
+.booking-input::placeholder{
+    color: #555;
+}
+.booking-input:focus{
+    outline: none;
+    border-color: #c0c0c0;
+    box-shadow: 0 0 0 2px rgba(192,192,192,0.1);
+}
+.booking-input option{
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+
+.booking-card {
+  background-color: rgba(255,255,255,0.04);
+  border: 1px solid #222;
+  border-radius: 8px;
+  padding: 16px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: border-color 0.3s ease;
+}
+.booking-card:hover{
+    border-color: #c0c0c0;
+}
+.booking-info{
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+.booking-icon{
+    font-size: 1.6rem;
+    margin-top: 2px;
+}
+.booking-name{
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+}
+.booking-car{
+    color: #c0c0c0;
+    font-size: 0.9rem;
+    margin-bottom: 2px;
+}
+.booking-date{
+    color: #888;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .garage-section{
+        padding: 18px;
+    }
+    .booking-card{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
